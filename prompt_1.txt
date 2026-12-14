@@ -1,0 +1,22 @@
+Hãy đóng vai một Senior Fullstack Engineer & EdTech UI/UX Designer. Hãy khởi tạo dự án web học tập tương tác 1-1 ("Học Cùng Anh") dành cho trẻ 7 tuổi (ADHD & chậm hiểu ngôn ngữ) theo mô hình 2 thư mục `client/` và `server/`:
+
+1. CẤU TRÚC DỰ ÁN & TECH STACK:
+- `client/`: Khởi tạo bằng **Vite + React (JavaScript `.jsx`/`.js`, KHÔNG dùng TypeScript)** + Tailwind CSS + Framer Motion + `socket.io-client` + Lucide Icons. Dữ liệu bài học lưu trong thư mục `client/src/data/*.json`.
+- `server/`: Khởi tạo bằng **Node.js + Express + Socket.io + Cors + Multer** (dùng ES Modules `type: "module"`), có sẵn thư mục `server/uploads/` để lưu file ghi âm và ảnh tùy chỉnh, cùng file `server/data/custom_lessons.json`.
+
+2. DESIGN SYSTEM CHUẨN TODO MATH & OTSIMO (BẮT BUỘC):
+- Import Google Font `Nunito` (weights: 600, 700, 800, 900) hỗ trợ đầy đủ tiếng Việt.
+- Bảng màu:
+  + Nền sảnh chọn bài (Home): Xanh bạc hà dịu mắt `#4DB68D` (giống Todo Math).
+  + Nền màn hình làm bài (Workspace): Kem sáng `#F8FAFC` với thẻ bài tập trung tâm màu trắng `#FFFFFF` bo góc lớn (`rounded-[32px]`) và bóng đổ mềm `0 14px 30px rgba(0, 168, 255, 0.12)` (giống Otsimo).
+  + Màu nhấn: Xanh Otsimo `#00A8FF` (đáy đậm `#0077CC`), Vàng Todo `#FACC15` (đáy đậm `#CA8A04`), Xanh lá tiến độ `#22C55E` (đáy đậm `#15803D`), Đỏ san hô `#F43F5E` (đáy đậm `#BE123C`).
+- Tactile 3D UI (`TactileButton.jsx` & `ToyTile.jsx`): Mọi nút bấm và thẻ học đều có `border-b-[6px]` màu tối hơn để trông như khối xếp hình nhựa/gỗ; khi nhấn (`active`) dịch xuống `translate-y-[4px]` và `border-b-[2px]`.
+- Linh vật SVG (`TodoMascot.jsx`): Vẽ bạn khối vuông vàng bo tròn đội mũ cói kèm bạn nhỏ xám tròn xoe mắt ở góc màn hình với 3 trạng thái Framer Motion: `idle` (chớp mắt nhẹ, đứng yên), `happy` (nhảy lên vỗ tay), `encourage` (gật đầu nhẹ).
+- Thẻ chọn bài kiểu TV Todo Math: Viền xám than `#374151` bo tròn dày có 2 chân nhỏ bên dưới, phía trên gắn biển gỗ nâu `#78350F` đính chiếc lá xanh.
+- Thanh tiến độ Otsimo (`ProgressBar.jsx`): Thanh ngang bo tròn dày `16px` lấp đầy bằng màu xanh lá `#22C55E` kèm ngôi sao vàng.
+
+3. ÂM THANH & GUARDRAILS:
+- Tạo `client/src/utils/soundEngine.js` (Web Audio API) tổng hợp tiếng "pop" khi chạm, "click" gỗ khi thả vào ô, "ting/fanfare" khi hoàn thành, và "boing" trầm êm dịu khi chọn nhầm (cấm tiếng còi gắt). Tích hợp `speakVi(text)` dùng Web Speech API (`vi-VN`, `rate: 0.85`) và ưu tiên phát file audio từ server nếu có.
+- Guardrail: Mọi nhãn chữ của bé tối đa 2-3 từ tiếng Việt, cỡ chữ >= 24px, vùng kéo thả >= 80x80px.
+
+Hãy dựng hoàn chỉnh bộ khung `client/` và `server/`, bộ UI Kit, Mascot SVG, `soundEngine.js`, và Màn hình Home (4 thẻ TV: "Đếm số", "Gộp & Bớt", "Chạm chữ hiện nghĩa", "Xếp câu 3 nhịp").

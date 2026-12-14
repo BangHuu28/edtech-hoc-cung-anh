@@ -1,0 +1,16 @@
+Hãy nạp đầy đủ dữ liệu giáo trình khởi đầu (Level 0) vào các file JSON của dự án và kiểm tra hoàn thiện:
+
+1. Nạp vào `client/src/data/mathLessons.json` (20 bài chia 4 phiên, mỗi phiên 5 bài):
+- Phiên 1: Đếm và nhận biết lượng 1–5 với Ten-Frame.
+- Phiên 2: Gộp vào phạm vi 5 (1+1, 2+1, 2+2, 3+2, 4+1).
+- Phiên 3: Lấy bớt phạm vi 5 (2-1, 3-1, 4-2, 5-1, 5-3).
+- Phiên 4: Gộp và bớt phạm vi 10 với thanh khối màu.
+
+2. Nạp vào `client/src/data/vietnameseLessons.json` (30 mục 2-3 từ gần gũi):
+- Chủ đề 1 (Đồ vật trong nhà): Cái bát, cái thìa, cái cốc, cái kéo, đôi dép, cái bàn, quyển vở, bút chì, cái gối, cánh cửa.
+- Chủ đề 2 (Hành động hằng ngày): Uống nước, ăn cơm, rửa tay, đánh răng, đi ngủ, mở cửa, đóng cửa, chạy bộ, ngồi học, vẽ tranh.
+- Chủ đề 3 (Câu 3 khối): "Mẹ rửa bát", "Bé uống nước", "Bố mở cửa", "Con mèo ngủ", "Em vẽ tranh"... kèm mã SVG minh họa trực quan cho từng mục.
+
+3. Kiểm tra & Hướng dẫn chạy:
+- Đảm bảo toàn bộ giao diện học của bé không có câu nào dài quá 4 từ, thao tác kéo thả hỗ trợ cả chuột và cảm ứng (`onPointerDown`/`onPointerMove` hoặc Framer Motion `drag`).
+- Viết file `README.md` ngắn gọn hướng dẫn lệnh cài đặt và chạy đồng thời cả `server` (Node.js) và `client` (Vite).

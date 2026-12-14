@@ -1,0 +1,14 @@
+Tiếp tục phát triển Module Toán Trực Quan trong `client/` với dữ liệu bài tập được tách riêng ra file `client/src/data/mathLessons.json`. Thiết kế giao diện mô phỏng các mini-game của Todo Math:
+
+1. Trò chơi 1: "Đếm số" (`CountingGame.jsx` - Khung 10 ô Ten-Frame):
+- Bên trái là khay gỗ bo tròn chứa đồ vật SVG sắc nét (quả táo, ngôi sao, cái kẹo, ô tô) lấy từ JSON.
+- Ở giữa là khung lưới Ten-Frame thiết kế như khay nhựa lõm xuống (`inner-shadow`) 5 hoặc 10 ô.
+- Bé kéo vật phẩm thả vào ô -> phát tiếng "pop", đọc đếm ("Một", "Hai"...) và làm sáng thẻ số tương ứng bên phải.
+
+2. Trò chơi 2: "Gộp & Bớt" (`MergeSplitGame.jsx` - Thanh khối màu & Giấy ô ly):
+- Nền khu vực làm bài là giấy vở ô ly vàng nhạt (`#FEF9C3` kẻ mờ `#FDE047`).
+- Phép Gộp (+): Hiển thị 2 thanh khối màu chia vạch đơn vị (ví dụ khối số 3 xanh dương + khối số 2 cam). Bé kéo 2 khối chạm vào nhau -> phát tiếng "tách" gộp lại thành khối 5 đơn vị, hiện phép tính `3 + 2 = 5` bằng các ô số vuông trắng.
+- Phép Bớt (-): Hiển thị nhóm vật thể, bé chạm để làm mờ/gạch chéo từng vật thể đi kèm tiếng "whoosh", rồi bấm chọn thẻ số kết quả nổi 3D bên dưới.
+
+3. Chế độ "Bảng tự do" (`MathSandbox.jsx`):
+- Bảng trắng ô ly cho phép anh trai kéo thả tự do các thanh khối số 1-10, đồ vật và dấu `+`, `-`, `=` để tự bày ví dụ trực tiếp khi đang dạy online.

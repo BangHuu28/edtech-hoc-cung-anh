@@ -1,0 +1,11 @@
+Tiếp tục phát triển Module Tiếng Việt Gắn Nghĩa trong `client/` với dữ liệu lưu trong `client/src/data/vietnameseLessons.json`, thiết kế theo phong cách thẻ trắng sạch sẽ của Otsimo:
+
+1. Trò chơi 3: "Chạm chữ hiện nghĩa" & "Chọn hình đúng" (`WordMeaningGame.jsx`):
+- Phía trên hiển thị 1 thẻ từ vựng nổi 3D cực lớn (ví dụ: "Cái kéo", "Uống nước", "Con mèo ngủ") kèm nút loa tròn xanh Otsimo `#00A8FF`.
+- Bên dưới là 2 hoặc 3 thẻ hình lớn (`rounded-3xl`) chứa hình minh họa SVG/hoạt cảnh chuyển động rõ nét hoặc ảnh từ server, không chi tiết nền gây rối.
+- Chạm đúng: viền chuyển xanh lá `#22C55E`, Mascot nhảy lên vỗ tay, thanh tiến độ tăng 1 nấc. Chạm nhầm: thẻ lắc ngang nhẹ và mờ đi (`opacity-40`) để bé tự chọn lại.
+
+2. Trò chơi 4: "Xếp câu 3 nhịp" (`SentenceBuilderGame.jsx` - Khối ghép Puzzle):
+- Phía trên là khung tranh minh họa lớn.
+- Phía dưới là 3 khay lắp ghép khớp nối puzzle phân biệt 3 màu: Xanh dương `[Ai / Con gì]` + Vàng cam `[Làm gì]` + Xanh lá `[Cái gì]` (ví dụ: `[Bé]` + `[ăn]` + `[bánh]`).
+- Kéo đúng từng khối từ đặt vào khay thì nhân vật/đồ vật tương ứng hiện lên khung tranh phía trên; đủ 3 khối thì bức tranh chạy hoạt cảnh minh họa trọn vẹn câu và đọc to cả câu.

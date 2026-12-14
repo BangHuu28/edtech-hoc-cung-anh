@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Build outputs
+dist/
+client/dist/
+
+# Environment & logs
+.env
+.env.*
+*.log
+npm-debug.log*
+
+# Runtime user uploads (keep folder structure)
+server/uploads/*
+!server/uploads/.gitkeep
+
+# Local AI agent skill caches
+.agent/
+.agents/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/

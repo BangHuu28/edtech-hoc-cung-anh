@@ -1,0 +1,107 @@
+[
+  {
+    "id": "math-count-1",
+    "mode": "counting",
+    "title": "Đếm 3 táo",
+    "targetNumber": 3,
+    "frameSize": 5,
+    "itemType": "apple",
+    "itemLabel": "Quả táo"
+  },
+  {
+    "id": "math-count-2",
+    "mode": "counting",
+    "title": "Đếm 5 sao",
+    "targetNumber": 5,
+    "frameSize": 5,
+    "itemType": "star",
+    "itemLabel": "Ngôi sao"
+  },
+  {
+    "id": "math-count-3",
+    "mode": "counting",
+    "title": "Đếm 4 kẹo",
+    "targetNumber": 4,
+    "frameSize": 5,
+    "itemType": "candy",
+    "itemLabel": "Cái kẹo"
+  },
+  {
+    "id": "math-count-4",
+    "mode": "counting",
+    "title": "Đếm 6 ô tô",
+    "targetNumber": 6,
+    "frameSize": 10,
+    "itemType": "car",
+    "itemLabel": "Ô tô"
+  },
+  {
+    "id": "math-count-5",
+    "mode": "counting",
+    "title": "Đếm 8 táo",
+    "targetNumber": 8,
+    "frameSize": 10,
+    "itemType": "apple",
+    "itemLabel": "Quả táo"
+  },
+  {
+    "id": "math-merge-1",
+    "mode": "merge-split",
+    "operation": "add",
+    "title": "Gộp 2 + 1",
+    "leftValue": 2,
+    "rightValue": 1,
+    "answer": 3
+  },
+  {
+    "id": "math-split-1",
+    "mode": "merge-split",
+    "operation": "subtract",
+    "title": "Bớt 3 - 1",
+    "startValue": 3,
+    "removeValue": 1,
+    "answer": 2,
+    "itemType": "apple",
+    "options": [1, 2, 3]
+  },
+  {
+    "id": "math-merge-2",
+    "mode": "merge-split",
+    "operation": "add",
+    "title": "Gộp 3 + 2",
+    "leftValue": 3,
+    "rightValue": 2,
+    "answer": 5
+  },
+  {
+    "id": "math-split-2",
+    "mode": "merge-split",
+    "operation": "subtract",
+    "title": "Bớt 4 - 2",
+    "startValue": 4,
+    "removeValue": 2,
+    "answer": 2,
+    "itemType": "star",
+    "options": [1, 2, 4]
+  },
+  {
+    "id": "math-merge-3",
+    "mode": "merge-split",
+    "operation": "add",
+    "title": "Gộp 4 + 3",
+    "leftValue": 4,
+    "rightValue": 3,
+    "answer": 7
+  },
+  {
+    "id": "math-split-3",
+    "mode": "merge-split",
+    "operation": "subtract",
+    "title": "Bớt 5 - 2",
+    "startValue": 5,
+    "removeValue": 2,
+    "answer": 3,
+    "itemType": "candy",
+    "options": [2, 3, 4]
+  }
+]

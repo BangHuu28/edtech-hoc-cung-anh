@@ -1,0 +1,38 @@
+[
+  {
+    "id": "vi-word-1",
+    "mode": "word-meaning",
+    "phrase": "Quả táo",
+    "category": "object",
+    "iconKey": "apple",
+    "distractors": ["star", "car"]
+  },
+  {
+    "id": "vi-word-2",
+    "mode": "word-meaning",
+    "phrase": "Uống nước",
+    "category": "action",
+    "iconKey": "cup",
+    "distractors": ["scissors", "book"]
+  },
+  {
+    "id": "vi-sentence-1",
+    "mode": "sentence-builder",
+    "phrase": "Bé ăn bánh",
+    "parts": {
+      "who": "Bé",
+      "action": "ăn",
+      "what": "bánh"
+    }
+  },
+  {
+    "id": "vi-sentence-2",
+    "mode": "sentence-builder",
+    "phrase": "Mèo uống sữa",
+    "parts": {
+      "who": "Mèo",
+      "action": "uống",
+      "what": "sữa"
+    }
+  }
+]

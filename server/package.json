@@ -1,0 +1,17 @@
+{
+  "name": "hoc-cung-anh-server",
+  "version": "1.0.0",
+  "description": "Backend API and Socket.io real-time sync server for Hoc Cung Anh 1-1 EdTech app",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "multer": "^2.5.0",
+    "socket.io": "^4.8.1"
+  }
+}

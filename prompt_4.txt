@@ -1,0 +1,15 @@
+Hãy hoàn thiện Backend Node.js (`server/`) và kết nối với Frontend (`client/`) để phục vụ dạy kèm Online 1-1 giữa anh trai (Tutor) và em trai (Student):
+
+1. REST API trên Express (`server/index.js`):
+- `GET /api/lessons`: Trả về toàn bộ bài học mặc định kết hợp với danh sách từ vựng/bài tập tùy chỉnh trong `server/data/custom_lessons.json`.
+- `POST /api/lessons/custom`: Dùng `multer` nhận form-data gồm cụm từ tiếng Việt (2-3 chữ), loại bài học, file ảnh minh họa (`image`) và file ghi âm giọng nói của anh trai (`audio` định dạng `.webm`/`.mp3`), lưu file vào `server/uploads/` và ghi metadata vào `server/data/custom_lessons.json`.
+- `DELETE /api/lessons/custom/:id`: Xóa mục tùy chỉnh và file đính kèm tương ứng.
+
+2. Đồng bộ phòng học thời gian thực bằng Socket.io:
+- Tạo cơ chế phòng học theo mã 4 chữ số đơn giản (ví dụ `1234`) để anh trai mở máy ở xa và em trai mở máy ở nhà cùng vào 1 phiên học.
+- Đồng bộ tức thì các sự kiện: chuyển bài tập (`sync:change-lesson`), thao tác kéo thả vật thể (`sync:drag-item`), và các lệnh từ Thanh công cụ Anh trai (`TutorBar.jsx`):
+  + `tutor:spotlight-hint`: Làm đáp án đúng trên màn hình của bé nhấp nháy phát sáng và phóng to 1.1x.
+  + `tutor:praise`: Bắn pháo hoa trên màn hình của bé và cho Mascot nhảy vỗ tay.
+
+3. Giao diện Quản lý Nội dung (`CustomLessonModal.jsx`):
+- Cho phép anh trai nhập từ mới, chọn ảnh từ máy tính và bấm nút thu âm trực tiếp giọng nói của mình ngay trên trình duyệt bằng `navigator.mediaDevices.getUserMedia` (MediaRecorder API) rồi gửi lưu thẳng về server Node.js.
